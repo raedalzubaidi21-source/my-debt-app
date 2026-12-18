@@ -6859,11 +6859,12 @@
       "customerId": "mqwdxmql8f3z",
       "type": "li",
       "amount": 35000,
-      "remainingAmount": 35000,
+      "remainingAmount": 0,
       "dueDate": "2026-11-24",
       "note": "",
-      "paid": false,
-      "createdAt": "2026-11-24T13:10:48.202Z"
+      "paid": true,
+      "createdAt": "2026-11-24T13:10:48.202Z",
+      "paidAt": "2026-12-18T17:26:04.202Z"
     },
     {
       "id": "mwupt8xnags9",
@@ -9782,6 +9783,14 @@
       "amount": 70000,
       "paidAt": "2026-12-18T17:26:00.869Z",
       "note": "تسديد 70000 د.ع"
+    },
+    {
+      "id": "mxt9f162dntx",
+      "customerId": "mqwdxmql8f3z",
+      "debtId": "mwupqb9l2xrt",
+      "amount": 35000,
+      "paidAt": "2026-12-18T17:26:04.202Z",
+      "note": "تسديد 35000 د.ع"
     }
   ]
 }
