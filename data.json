@@ -4171,11 +4171,12 @@
       "customerId": "mqwdxmql8clu",
       "type": "li",
       "amount": 35000,
-      "remainingAmount": 35000,
+      "remainingAmount": 0,
       "dueDate": "2026-08-20",
       "note": "",
-      "paid": false,
-      "createdAt": "2026-08-20T15:56:56.066Z"
+      "paid": true,
+      "createdAt": "2026-08-20T15:56:56.066Z",
+      "paidAt": "2026-12-18T17:27:08.678Z"
     },
     {
       "id": "mt2suqmmnvgb",
@@ -4984,11 +4985,12 @@
       "customerId": "mqwdxmql8clu",
       "type": "li",
       "amount": 35000,
-      "remainingAmount": 35000,
+      "remainingAmount": 0,
       "dueDate": "2026-09-21",
       "note": "",
-      "paid": false,
-      "createdAt": "2026-09-21T15:30:04.724Z"
+      "paid": true,
+      "createdAt": "2026-09-21T15:30:04.724Z",
+      "paidAt": "2026-12-18T17:27:08.678Z"
     },
     {
       "id": "mubej30opthu",
@@ -5925,11 +5927,12 @@
       "customerId": "mqwdxmql8clu",
       "type": "li",
       "amount": 35000,
-      "remainingAmount": 35000,
+      "remainingAmount": 0,
       "dueDate": "2026-10-16",
       "note": "",
-      "paid": false,
-      "createdAt": "2026-10-16T11:13:56.062Z"
+      "paid": true,
+      "createdAt": "2026-10-16T11:13:56.062Z",
+      "paidAt": "2026-12-18T17:27:08.678Z"
     },
     {
       "id": "mvavky0g5v1b",
@@ -6556,11 +6559,12 @@
       "customerId": "mqwdxmql8clu",
       "type": "li",
       "amount": 35000,
-      "remainingAmount": 35000,
+      "remainingAmount": 0,
       "dueDate": "2026-11-17",
       "note": "",
-      "paid": false,
-      "createdAt": "2026-11-17T13:43:52.874Z"
+      "paid": true,
+      "createdAt": "2026-11-17T13:43:52.874Z",
+      "paidAt": "2026-12-18T17:27:08.678Z"
     },
     {
       "id": "mwkqu2b1zo1w",
@@ -9846,6 +9850,14 @@
       "amount": 35000,
       "paidAt": "2026-12-18T17:26:04.202Z",
       "note": "تسديد 35000 د.ع"
+    },
+    {
+      "id": "mxt9gex27bsn",
+      "customerId": "mqwdxmql8clu",
+      "debtId": "mt1pe6iq5hfg",
+      "amount": 140000,
+      "paidAt": "2026-12-18T17:27:08.678Z",
+      "note": "تسديد 140000 د.ع"
     }
   ]
 }
