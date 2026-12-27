@@ -7672,6 +7672,17 @@
       "note": "",
       "paid": false,
       "createdAt": "2026-12-27T10:29:09.998Z"
+    },
+    {
+      "id": "my5pimvdjri2",
+      "customerId": "mvi6q3fvd9m2",
+      "type": "li",
+      "amount": 35000,
+      "remainingAmount": 35000,
+      "dueDate": "2026-12-27",
+      "note": "",
+      "paid": false,
+      "createdAt": "2026-12-27T10:30:00.266Z"
     }
   ],
   "payments": [
